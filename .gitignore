@@ -1,0 +1,32 @@
+# Python build artefacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+.env
+.env.*
+
+# Model weights (must come from a model registry, not this repo)
+*.safetensors
+*.ckpt
+*.pth
+*.onnx
+*.gguf
+
+# Heavy training-only data (re-fetch on demand)
+vendor/Text2midi/captions/captions.json

@@ -1,0 +1,52 @@
+{
+  "comfyui_local_checkpoint": {
+    "env": "",
+    "base_url": "",
+    "models": ["use_checkpoint_loader_node"]
+  },
+  "openai": {
+    "env": "OPENAI_API_KEY",
+    "base_url": "https://api.openai.com/v1",
+    "models": ["gpt-4.1", "gpt-4.1-mini", "gpt-4o", "gpt-4o-mini"]
+  },
+  "gemini": {
+    "env": "GEMINI_API_KEY",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "models": ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-1.5-pro", "gemini-1.5-flash"]
+  },
+  "anthropic": {
+    "env": "ANTHROPIC_API_KEY",
+    "base_url": "https://api.anthropic.com/v1",
+    "models": ["claude-4-opus", "claude-4-sonnet", "claude-3.7-sonnet", "claude-3.5-sonnet"]
+  },
+  "deepseek": {
+    "env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com/v1",
+    "models": ["deepseek-chat", "deepseek-reasoner"]
+  },
+  "openrouter": {
+    "env": "OPENROUTER_API_KEY",
+    "base_url": "https://openrouter.ai/api/v1",
+    "models": ["openai/gpt-4.1-mini", "google/gemini-2.5-flash", "anthropic/claude-3.7-sonnet", "deepseek/deepseek-chat"]
+  },
+  "groq": {
+    "env": "GROQ_API_KEY",
+    "base_url": "https://api.groq.com/openai/v1",
+    "models": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "mixtral-8x7b-32768"]
+  },
+  "mistral": {
+    "env": "MISTRAL_API_KEY",
+    "base_url": "https://api.mistral.ai/v1",
+    "models": ["mistral-large-latest", "mistral-small-latest", "codestral-latest"]
+  },
+  "local_openai_compatible": {
+    "env": "",
+    "base_url": "http://127.0.0.1:1234/v1",
+    "models": ["local-model", "qwen2.5", "llama3.1", "mistral"]
+  },
+  "ollama": {
+    "env": "",
+    "base_url": "http://127.0.0.1:11434",
+    "models": ["llama3.1", "llama3.2", "qwen2.5", "mistral", "gemma2"]
+  }
+}
