@@ -1,0 +1,48 @@
+# kjuma-omni-bundle — root requirements
+#
+# ComfyDeploy installs the FIRST `requirements.txt` it finds at the root of a
+# cloned custom_node repo. Sub-package requirements.txt are ignored. So we
+# union them here. Updating this file = rebuild the ComfyDeploy machine.
+#
+# Source breakdown:
+#   • vibevoice_comfyui/        → the bulk (TTS deps)
+#   • omni_game_audio_midi/     → mido (MIDI I/O); skips Text2midi training deps
+#   • omni_sfx_master/          → soundfile already covered by vibevoice
+#   • sprite_sheet_router/      → numpy / torch / PIL already in ComfyUI base
+#   • omni_animation_sheet/     → huggingface_hub already in base
+#   • omni_pose_template_refs/  → core ComfyUI only
+#   • comfyui_pixal3d_preprocess/ → transformers (already pulled by vibevoice)
+#   • comfyui_multi_provider_prompt/ → LLM SDKs are OPTIONAL — uncomment what you use
+
+# ─── VibeVoice (TTS — heaviest sub-package) ──────────────────────────────
+accelerate>=1.6.0
+transformers>=4.51.3
+diffusers
+tqdm
+scipy
+ml-collections
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.20.0
+librosa>=0.9.0
+soundfile>=0.12.0
+av>=14.3.0
+peft>=0.17.0
+huggingface_hub>=0.25.1
+absl-py
+aiortc
+bitsandbytes
+protobuf
+
+# ─── omni_game_audio_midi (MIDI handling) ────────────────────────────────
+mido
+
+# ─── comfyui_multi_provider_prompt (optional LLM SDKs) ───────────────────
+# Uncomment ONLY the providers you actually call from workflows; each one
+# adds ~10-30 MB to the image and a few seconds of install time.
+# openai>=1.0
+# anthropic>=0.30
+# google-generativeai>=0.5
+# groq
+# mistralai
+# ollama
